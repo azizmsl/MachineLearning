@@ -1,0 +1,18 @@
+,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+Age,520.0,,,,48.02884615384615,12.151465995249458,16.0,39.0,47.5,57.0,90.0
+Gender,520,2,Male,328,,,,,,,
+Polyuria,520,2,No,262,,,,,,,
+Polydipsia,520,2,No,287,,,,,,,
+sudden weight loss,520,2,No,303,,,,,,,
+weakness,520,2,Yes,305,,,,,,,
+Polyphagia,520,2,No,283,,,,,,,
+Genital thrush,520,2,No,404,,,,,,,
+visual blurring,520,2,No,287,,,,,,,
+Itching,520,2,No,267,,,,,,,
+Irritability,520,2,No,394,,,,,,,
+delayed healing,520,2,No,281,,,,,,,
+partial paresis,520,2,No,296,,,,,,,
+muscle stiffness,520,2,No,325,,,,,,,
+Alopecia,520,2,No,341,,,,,,,
+Obesity,520,2,No,432,,,,,,,
+class,520,2,Positive,320,,,,,,,

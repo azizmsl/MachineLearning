@@ -1,0 +1,18 @@
+,n_unique,dtype
+Age,51,int64
+Gender,2,str
+Polyuria,2,str
+Polydipsia,2,str
+sudden weight loss,2,str
+weakness,2,str
+Polyphagia,2,str
+Genital thrush,2,str
+visual blurring,2,str
+Itching,2,str
+Irritability,2,str
+delayed healing,2,str
+partial paresis,2,str
+muscle stiffness,2,str
+Alopecia,2,str
+Obesity,2,str
+class,2,str

@@ -1,0 +1,10 @@
+,n_unique,dtype
+Pregnancies,17,int64
+Glucose,136,int64
+BloodPressure,47,int64
+SkinThickness,51,int64
+Insulin,186,int64
+BMI,248,float64
+Pedigree,517,float64
+Age,52,int64
+Outcome,2,int64

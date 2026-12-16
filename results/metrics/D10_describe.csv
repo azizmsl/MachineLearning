@@ -1,0 +1,19 @@
+,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+Age,952,4,less than 40,488,,,,,,,
+Gender,952,2,Male,580,,,,,,,
+Family_Diabetes,952,2,no,498,,,,,,,
+highBP,952,2,no,724,,,,,,,
+PhysicallyActive,952,4,less than half an hr,336,,,,,,,
+BMI,948.0,,,,25.763713080168777,5.402595462333645,15.0,22.0,25.0,29.0,45.0
+Smoking,952,2,no,844,,,,,,,
+Alcohol,952,2,no,760,,,,,,,
+Sleep,952.0,,,,6.949579831932773,1.273188629777833,4.0,6.0,7.0,8.0,11.0
+SoundSleep,952.0,,,,5.495798319327731,1.8656176243178602,0.0,4.0,6.0,7.0,11.0
+RegularMedicine,952,3,no,615,,,,,,,
+JunkFood,952,4,occasionally,672,,,,,,,
+Stress,952,4,sometimes,564,,,,,,,
+BPLevel,952,5,normal,708,,,,,,,
+Pregancies,910.0,,,,0.3868131868131868,0.9094551362933893,0.0,0.0,0.0,0.0,4.0
+Pdiabetes,951,3,0,936,,,,,,,
+UriationFreq,952,2,not much,664,,,,,,,
+Diabetic,951,2,no,685,,,,,,,

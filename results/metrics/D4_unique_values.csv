@@ -1,0 +1,14 @@
+,n_unique,dtype
+age,47,float64
+anaemia,2,int64
+creatinine_phosphokinase,208,int64
+diabetes,2,int64
+ejection_fraction,17,int64
+high_blood_pressure,2,int64
+platelets,176,float64
+serum_creatinine,40,float64
+serum_sodium,27,int64
+sex,2,int64
+smoking,2,int64
+time,148,int64
+DEATH_EVENT,2,int64

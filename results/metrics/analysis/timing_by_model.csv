@@ -1,0 +1,16 @@
+model,fit_time_s,pred_time_s
+Dagging,0.613,0.022
+Decision Tree,1.321,0.02
+XGBoost,3.284,0.025
+LightGBM,3.351,0.039
+Classical Bagging,3.955,0.064
+Random Subspace,4.417,0.065
+AdaBoost,7.645,0.092
+CatBoost,9.927,0.02
+Extra Trees,10.081,0.087
+Classical Boosting,11.012,0.022
+LogitBoost (alt.),12.59,0.021
+Random Forest,12.806,0.073
+Multi-Level Stacking,21.849,0.35
+Classical Stacking,22.621,0.201
+Two-Level Stacking,45.619,0.132

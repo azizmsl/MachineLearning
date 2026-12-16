@@ -1,0 +1,7 @@
+metric,pdf_mean_pct,group_split_mean_pct,row_split_mean_pct,row_split_gap_pp
+accuracy,99.83,70.68,71.96,-27.87
+precision,99.50,32.55,43.96,-55.54
+recall,99.50,24.78,32.91,-66.59
+f1,99.50,25.63,35.64,-63.86
+auc,99.75,85.24,88.70,-11.05
+auprc,99.92,34.16,41.32,-58.60

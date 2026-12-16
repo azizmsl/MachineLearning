@@ -1,0 +1,28 @@
+,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+Cancer,450,2,Y,310,,,,,,,
+Year,450,2,Prepandemic,266,,,,,,,
+Month,450.0,,,,6.757777777777778,3.4494755347710346,1.0,4.0,7.0,10.0,12.0
+Bleed,310,2,N,304,,,,,,,
+Mode_Presentation,450,3,Symptomatic,201,,,,,,,
+Age,450.0,,,,70.3711111111111,10.572585514633662,27.0,65.0,72.0,78.0,96.0
+Gender,450,2,M,335,,,,,,,
+Etiology,311,8,NAFLD,120,,,,,,,
+Cirrhosis,311,2,Y,215,,,,,,,
+Size,400.0,,,,53.355,40.28325740388517,10.0,24.0,40.0,70.5,220.0
+HCC_TNM_Stage,311,4,I,127,,,,,,,
+HCC_BCLC_Stage,311,5,C,152,,,,,,,
+ICC_TNM_Stage,139,4,IV,95,,,,,,,
+Treatment_grps,448,7,Supportive care,236,,,,,,,
+Survival_fromMDM,450.0,,,,12.69662222222222,9.703300274992863,-0.03,4.0325,10.785,21.2825,32.77
+Alive_Dead,450,2,Dead,264,,,,,,,
+Type_of_incidental_finding,124,4,Secondary care—acute,66,,,,,,,
+Surveillance_programme,311,2,N,190,,,,,,,
+Surveillance_effectiveness,117,3,Consistent,78,,,,,,,
+Mode_of_surveillance_detection,98,3,US,70,,,,,,,
+Time_diagnosis_1st_Tx,158.0,,,,-6.570379746835445,114.31287552451343,-1434.07,1.2075,1.915,3.16,13.57
+Date_incident_surveillance_scan,33,2,Y,21,,,,,,,
+PS,448.0,,,,1.2254464285714286,1.0300082651156037,0.0,0.0,1.0,2.0,4.0
+Time_MDM_1st_treatment,162.0,,,,2.3859876543209877,2.103354747158268,-0.87,1.185,1.8,2.7225,15.0
+Time_decisiontotreat_1st_treatment,107.0,,,,1.5008411214953272,1.4928010403994225,-0.87,0.715,1.37,1.7149999999999999,11.9
+Prev_known_cirrhosis,445,2,Y,273,,,,,,,
+Months_from_last_surveillance,112.0,,,,10.649970237955358,12.262525376946964,0.33,5.56666666675,6.3,10.6,82.43333333

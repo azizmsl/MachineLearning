@@ -1,0 +1,13 @@
+,n_unique,dtype
+age,50,int64
+sex,2,int64
+chest pain type,4,int64
+resting bp s,67,int64
+cholesterol,222,int64
+fasting blood sugar,2,int64
+resting ecg,3,int64
+max heart rate,119,int64
+exercise angina,2,int64
+oldpeak,53,float64
+ST slope,4,int64
+target,2,int64

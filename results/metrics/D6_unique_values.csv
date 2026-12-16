@@ -1,0 +1,12 @@
+,n_unique,dtype
+Age,72,int64
+Gender,2,str
+TB,113,float64
+DB,80,float64
+Alkphos,263,int64
+Sgpt,152,int64
+Sgot,177,int64
+TP,58,float64
+ALB,40,float64
+AG_ratio,69,float64
+Selector,2,int64

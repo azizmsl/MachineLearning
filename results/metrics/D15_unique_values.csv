@@ -1,0 +1,8 @@
+,n_unique,dtype
+lesion_id,7470,str
+image_id,10015,str
+dx,7,str
+dx_type,4,str
+age,18,float64
+sex,3,str
+localization,15,str

@@ -1,0 +1,2 @@
+dataset,model,feature_mode,split,categorical_encoding,best_cv_accuracy,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_auc_macro_ovr,test_auprc_macro,best_params
+D15,Decision Tree,keep all six predictors; one-hot lesion_id; ordinal other categories,stratified row split 80/20 seed 42,one-hot lesion_id; ordinal remaining categories,0.6967053036480444,0.6939590614078882,0.16094852552205216,0.2278717181401745,0.18530181782256472,0.8619007062730942,0.303560058713693,"{""clf__criterion"": ""gini"", ""clf__max_depth"": 5, ""clf__min_samples_leaf"": 1}"

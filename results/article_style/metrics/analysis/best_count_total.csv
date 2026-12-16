@@ -1,0 +1,16 @@
+model,accuracy,precision,recall,f1,auc,auprc,TOTAL
+Extra Trees,7,8,6,6,7,6,40
+Multi-Level Stacking,6,5,8,6,7,6,38
+CatBoost,6,5,7,6,5,5,34
+XGBoost,6,8,4,4,6,5,33
+Random Forest,5,5,8,4,5,5,32
+Two-Level Stacking,4,4,8,4,5,6,31
+LightGBM,5,4,6,5,4,4,28
+Random Subspace,4,6,3,2,4,4,23
+AdaBoost,4,5,3,4,2,3,21
+Classical Boosting,3,4,4,3,4,3,21
+Classical Bagging,1,5,4,2,2,2,16
+LogitBoost (alt.),2,4,1,2,3,4,16
+Classical Stacking,3,2,3,3,2,2,15
+Decision Tree,2,4,3,2,2,2,15
+Dagging,2,2,3,1,1,1,10

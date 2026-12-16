@@ -1,0 +1,15 @@
+,n_unique,dtype
+Bp,11,float64
+Sg,5,float64
+Al,6,float64
+Su,6,float64
+Rbc,2,float64
+Bu,118,float64
+Sc,85,float64
+Sod,35,float64
+Pot,41,float64
+Hemo,116,float64
+Wbcc,90,float64
+Rbcc,46,float64
+Htn,3,float64
+Class,2,int64

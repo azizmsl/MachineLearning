@@ -1,0 +1,15 @@
+,n_unique,dtype
+age,41,int64
+sex,2,int64
+cp,4,int64
+trestbps,49,int64
+chol,152,int64
+fbs,2,int64
+restecg,3,int64
+thalach,91,int64
+exang,2,int64
+oldpeak,40,float64
+slope,3,int64
+ca,5,int64
+thal,4,int64
+target,2,int64

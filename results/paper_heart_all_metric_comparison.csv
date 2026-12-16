@@ -1,0 +1,361 @@
+Paper Dataset,Local File,Model,Metric,Project Score (%),Published Score (%),Difference (percentage points)
+D1,D4.csv,Classical Bagging,Accuracy (%),91.6,92,-0.4
+D1,D4.csv,Decision Tree,Accuracy (%),87.82,92,-4.18
+D1,D4.csv,Dagging,Accuracy (%),83.19,92,-8.81
+D1,D4.csv,Random Forest,Accuracy (%),92.86,92,0.86
+D1,D4.csv,Extra Trees,Accuracy (%),90.76,92,-1.24
+D1,D4.csv,Random Subspace,Accuracy (%),91.18,92,-0.82
+D1,D4.csv,Classical Boosting,Accuracy (%),90.34,79,11.34
+D1,D4.csv,AdaBoost,Accuracy (%),85.29,88,-2.71
+D1,D4.csv,CatBoost,Accuracy (%),90.76,94,-3.24
+D1,D4.csv,XGBoost,Accuracy (%),92.44,95,-2.56
+D1,D4.csv,LightGBM,Accuracy (%),89.92,96,-6.08
+D1,D4.csv,LogitBoost,Accuracy (%),87.82,92,-4.18
+D1,D4.csv,Classical Stacking,Accuracy (%),91.6,94,-2.4
+D1,D4.csv,Two-Level Stacking,Accuracy (%),92.02,95,-2.98
+D1,D4.csv,Multi-Level Stacking,Accuracy (%),92.02,95,-2.98
+D2,D3.csv,Classical Bagging,Accuracy (%),83.61,87,-3.39
+D2,D3.csv,Decision Tree,Accuracy (%),78.69,87,-8.31
+D2,D3.csv,Dagging,Accuracy (%),73.77,87,-13.23
+D2,D3.csv,Random Forest,Accuracy (%),85.25,87,-1.75
+D2,D3.csv,Extra Trees,Accuracy (%),83.61,87,-3.39
+D2,D3.csv,Random Subspace,Accuracy (%),80.33,87,-6.67
+D2,D3.csv,Classical Boosting,Accuracy (%),81.97,77,4.97
+D2,D3.csv,AdaBoost,Accuracy (%),81.97,85,-3.03
+D2,D3.csv,CatBoost,Accuracy (%),81.97,84,-2.03
+D2,D3.csv,XGBoost,Accuracy (%),78.69,85,-6.31
+D2,D3.csv,LightGBM,Accuracy (%),80.33,85,-4.67
+D2,D3.csv,LogitBoost,Accuracy (%),83.61,86,-2.39
+D2,D3.csv,Classical Stacking,Accuracy (%),85.25,89,-3.75
+D2,D3.csv,Two-Level Stacking,Accuracy (%),85.25,74,11.25
+D2,D3.csv,Multi-Level Stacking,Accuracy (%),81.97,84,-2.03
+D3,D2.csv,Classical Bagging,Accuracy (%),100.0,98,2.0
+D3,D2.csv,Decision Tree,Accuracy (%),98.54,98,0.54
+D3,D2.csv,Dagging,Accuracy (%),93.17,98,-4.83
+D3,D2.csv,Random Forest,Accuracy (%),100.0,98,2.0
+D3,D2.csv,Extra Trees,Accuracy (%),100.0,98,2.0
+D3,D2.csv,Random Subspace,Accuracy (%),100.0,99,1.0
+D3,D2.csv,Classical Boosting,Accuracy (%),97.56,66,31.56
+D3,D2.csv,AdaBoost,Accuracy (%),88.78,91,-2.22
+D3,D2.csv,CatBoost,Accuracy (%),100.0,99,1.0
+D3,D2.csv,XGBoost,Accuracy (%),100.0,99,1.0
+D3,D2.csv,LightGBM,Accuracy (%),100.0,99,1.0
+D3,D2.csv,LogitBoost,Accuracy (%),88.78,94,-5.22
+D3,D2.csv,Classical Stacking,Accuracy (%),100.0,99,1.0
+D3,D2.csv,Two-Level Stacking,Accuracy (%),100.0,100,0.0
+D3,D2.csv,Multi-Level Stacking,Accuracy (%),100.0,99,1.0
+D4,D1.csv,Classical Bagging,Accuracy (%),81.67,68,13.67
+D4,D1.csv,Decision Tree,Accuracy (%),75.0,68,7.0
+D4,D1.csv,Dagging,Accuracy (%),80.0,70,10.0
+D4,D1.csv,Random Forest,Accuracy (%),83.33,70,13.33
+D4,D1.csv,Extra Trees,Accuracy (%),73.33,70,3.33
+D4,D1.csv,Random Subspace,Accuracy (%),80.0,77,3.0
+D4,D1.csv,Classical Boosting,Accuracy (%),81.67,70,11.67
+D4,D1.csv,AdaBoost,Accuracy (%),81.67,75,6.67
+D4,D1.csv,CatBoost,Accuracy (%),81.67,73,8.67
+D4,D1.csv,XGBoost,Accuracy (%),81.67,73,8.67
+D4,D1.csv,LightGBM,Accuracy (%),83.33,77,6.33
+D4,D1.csv,LogitBoost,Accuracy (%),81.67,70,11.67
+D4,D1.csv,Classical Stacking,Accuracy (%),83.33,99,-15.67
+D4,D1.csv,Two-Level Stacking,Accuracy (%),83.33,91,-7.67
+D4,D1.csv,Multi-Level Stacking,Accuracy (%),83.33,75,8.33
+D1,D4.csv,Classical Bagging,Precision (%),92.74,92,0.74
+D1,D4.csv,Decision Tree,Precision (%),91.45,92,-0.55
+D1,D4.csv,Dagging,Precision (%),81.62,92,-10.38
+D1,D4.csv,Random Forest,Precision (%),92.91,92,0.91
+D1,D4.csv,Extra Trees,Precision (%),93.33,92,1.33
+D1,D4.csv,Random Subspace,Precision (%),93.39,92,1.39
+D1,D4.csv,Classical Boosting,Precision (%),90.55,73,17.55
+D1,D4.csv,AdaBoost,Precision (%),84.21,88,-3.79
+D1,D4.csv,CatBoost,Precision (%),90.62,94,-3.38
+D1,D4.csv,XGBoost,Precision (%),93.55,95,-1.45
+D1,D4.csv,LightGBM,Precision (%),89.84,95,-5.16
+D1,D4.csv,LogitBoost,Precision (%),86.47,92,-5.53
+D1,D4.csv,Classical Stacking,Precision (%),92.06,94,-1.94
+D1,D4.csv,Two-Level Stacking,Precision (%),92.8,95,-2.2
+D1,D4.csv,Multi-Level Stacking,Precision (%),92.8,95,-2.2
+D2,D3.csv,Classical Bagging,Precision (%),79.49,87,-7.51
+D2,D3.csv,Decision Tree,Precision (%),76.32,87,-10.68
+D2,D3.csv,Dagging,Precision (%),74.29,87,-12.71
+D2,D3.csv,Random Forest,Precision (%),80.0,87,-7.0
+D2,D3.csv,Extra Trees,Precision (%),78.05,87,-8.95
+D2,D3.csv,Random Subspace,Precision (%),75.61,87,-11.39
+D2,D3.csv,Classical Boosting,Precision (%),78.95,70,8.95
+D2,D3.csv,AdaBoost,Precision (%),78.95,85,-6.05
+D2,D3.csv,CatBoost,Precision (%),76.19,85,-8.81
+D2,D3.csv,XGBoost,Precision (%),76.32,84,-7.68
+D2,D3.csv,LightGBM,Precision (%),76.92,85,-8.08
+D2,D3.csv,LogitBoost,Precision (%),81.08,86,-4.92
+D2,D3.csv,Classical Stacking,Precision (%),78.57,90,-11.43
+D2,D3.csv,Two-Level Stacking,Precision (%),78.57,74,4.57
+D2,D3.csv,Multi-Level Stacking,Precision (%),77.5,84,-6.5
+D3,D2.csv,Classical Bagging,Precision (%),100.0,98,2.0
+D3,D2.csv,Decision Tree,Precision (%),100.0,98,2.0
+D3,D2.csv,Dagging,Precision (%),93.33,98,-4.67
+D3,D2.csv,Random Forest,Precision (%),100.0,98,2.0
+D3,D2.csv,Extra Trees,Precision (%),100.0,98,2.0
+D3,D2.csv,Random Subspace,Precision (%),100.0,98,2.0
+D3,D2.csv,Classical Boosting,Precision (%),97.17,60,37.17
+D3,D2.csv,AdaBoost,Precision (%),86.61,91,-4.39
+D3,D2.csv,CatBoost,Precision (%),100.0,99,1.0
+D3,D2.csv,XGBoost,Precision (%),100.0,99,1.0
+D3,D2.csv,LightGBM,Precision (%),100.0,99,1.0
+D3,D2.csv,LogitBoost,Precision (%),87.96,99,-11.04
+D3,D2.csv,Classical Stacking,Precision (%),100.0,99,1.0
+D3,D2.csv,Two-Level Stacking,Precision (%),100.0,100,0.0
+D3,D2.csv,Multi-Level Stacking,Precision (%),100.0,99,1.0
+D4,D1.csv,Classical Bagging,Precision (%),72.22,67,5.22
+D4,D1.csv,Decision Tree,Precision (%),66.67,67,-0.33
+D4,D1.csv,Dagging,Precision (%),76.92,68,8.92
+D4,D1.csv,Random Forest,Precision (%),80.0,68,12.0
+D4,D1.csv,Extra Trees,Precision (%),63.64,68,-4.36
+D4,D1.csv,Random Subspace,Precision (%),76.92,77,-0.08
+D4,D1.csv,Classical Boosting,Precision (%),78.57,66,12.57
+D4,D1.csv,AdaBoost,Precision (%),83.33,80,3.33
+D4,D1.csv,CatBoost,Precision (%),90.0,76,14.0
+D4,D1.csv,XGBoost,Precision (%),83.33,73,10.33
+D4,D1.csv,LightGBM,Precision (%),84.62,77,7.62
+D4,D1.csv,LogitBoost,Precision (%),78.57,70,8.57
+D4,D1.csv,Classical Stacking,Precision (%),80.0,99,-19.0
+D4,D1.csv,Two-Level Stacking,Precision (%),80.0,91,-11.0
+D4,D1.csv,Multi-Level Stacking,Precision (%),80.0,78,2.0
+D1,D4.csv,Classical Bagging,Recall (%),91.27,93,-1.73
+D1,D4.csv,Decision Tree,Recall (%),84.92,93,-8.08
+D1,D4.csv,Dagging,Recall (%),88.1,95,-6.9
+D1,D4.csv,Random Forest,Recall (%),93.65,95,-1.35
+D1,D4.csv,Extra Trees,Recall (%),88.89,95,-6.11
+D1,D4.csv,Random Subspace,Recall (%),89.68,94,-4.32
+D1,D4.csv,Classical Boosting,Recall (%),91.27,97,-5.73
+D1,D4.csv,AdaBoost,Recall (%),88.89,88,0.89
+D1,D4.csv,CatBoost,Recall (%),92.06,94,-1.94
+D1,D4.csv,XGBoost,Recall (%),92.06,95,-2.94
+D1,D4.csv,LightGBM,Recall (%),91.27,95,-3.73
+D1,D4.csv,LogitBoost,Recall (%),91.27,92,-0.73
+D1,D4.csv,Classical Stacking,Recall (%),92.06,94,-1.94
+D1,D4.csv,Two-Level Stacking,Recall (%),92.06,95,-2.94
+D1,D4.csv,Multi-Level Stacking,Recall (%),92.06,95,-2.94
+D2,D3.csv,Classical Bagging,Recall (%),93.94,87,6.94
+D2,D3.csv,Decision Tree,Recall (%),87.88,87,0.88
+D2,D3.csv,Dagging,Recall (%),78.79,87,-8.21
+D2,D3.csv,Random Forest,Recall (%),96.97,87,9.97
+D2,D3.csv,Extra Trees,Recall (%),96.97,87,9.97
+D2,D3.csv,Random Subspace,Recall (%),93.94,87,6.94
+D2,D3.csv,Classical Boosting,Recall (%),90.91,97,-6.09
+D2,D3.csv,AdaBoost,Recall (%),90.91,86,4.91
+D2,D3.csv,CatBoost,Recall (%),96.97,89,7.97
+D2,D3.csv,XGBoost,Recall (%),87.88,90,-2.12
+D2,D3.csv,LightGBM,Recall (%),90.91,85,5.91
+D2,D3.csv,LogitBoost,Recall (%),90.91,85,5.91
+D2,D3.csv,Classical Stacking,Recall (%),100.0,89,11.0
+D2,D3.csv,Two-Level Stacking,Recall (%),100.0,74,26.0
+D2,D3.csv,Multi-Level Stacking,Recall (%),93.94,84,9.94
+D3,D2.csv,Classical Bagging,Recall (%),100.0,97,3.0
+D3,D2.csv,Decision Tree,Recall (%),97.14,97,0.14
+D3,D2.csv,Dagging,Recall (%),93.33,97,-3.67
+D3,D2.csv,Random Forest,Recall (%),100.0,97,3.0
+D3,D2.csv,Extra Trees,Recall (%),100.0,97,3.0
+D3,D2.csv,Random Subspace,Recall (%),100.0,100,0.0
+D3,D2.csv,Classical Boosting,Recall (%),98.1,98,0.1
+D3,D2.csv,AdaBoost,Recall (%),92.38,91,1.38
+D3,D2.csv,CatBoost,Recall (%),100.0,99,1.0
+D3,D2.csv,XGBoost,Recall (%),100.0,99,1.0
+D3,D2.csv,LightGBM,Recall (%),100.0,99,1.0
+D3,D2.csv,LogitBoost,Recall (%),90.48,99,-8.52
+D3,D2.csv,Classical Stacking,Recall (%),100.0,99,1.0
+D3,D2.csv,Two-Level Stacking,Recall (%),100.0,100,0.0
+D3,D2.csv,Multi-Level Stacking,Recall (%),100.0,99,1.0
+D4,D1.csv,Classical Bagging,Recall (%),68.42,48,20.42
+D4,D1.csv,Decision Tree,Recall (%),42.11,48,-5.89
+D4,D1.csv,Dagging,Recall (%),52.63,52,0.63
+D4,D1.csv,Random Forest,Recall (%),63.16,52,11.16
+D4,D1.csv,Extra Trees,Recall (%),36.84,52,-15.16
+D4,D1.csv,Random Subspace,Recall (%),52.63,44,8.63
+D4,D1.csv,Classical Boosting,Recall (%),57.89,86,-28.11
+D4,D1.csv,AdaBoost,Recall (%),52.63,75,-22.37
+D4,D1.csv,CatBoost,Recall (%),47.37,73,-25.63
+D4,D1.csv,XGBoost,Recall (%),52.63,73,-20.37
+D4,D1.csv,LightGBM,Recall (%),57.89,77,-19.11
+D4,D1.csv,LogitBoost,Recall (%),57.89,70,-12.11
+D4,D1.csv,Classical Stacking,Recall (%),63.16,99,-35.84
+D4,D1.csv,Two-Level Stacking,Recall (%),63.16,90,-26.84
+D4,D1.csv,Multi-Level Stacking,Recall (%),63.16,75,-11.84
+D1,D4.csv,Classical Bagging,F1 (%),92.0,92,0.0
+D1,D4.csv,Decision Tree,F1 (%),88.07,92,-3.93
+D1,D4.csv,Dagging,F1 (%),84.73,93,-8.27
+D1,D4.csv,Random Forest,F1 (%),93.28,93,0.28
+D1,D4.csv,Extra Trees,F1 (%),91.06,93,-1.94
+D1,D4.csv,Random Subspace,F1 (%),91.5,93,-1.5
+D1,D4.csv,Classical Boosting,F1 (%),90.91,83,7.91
+D1,D4.csv,AdaBoost,F1 (%),86.49,88,-1.51
+D1,D4.csv,CatBoost,F1 (%),91.34,94,-2.66
+D1,D4.csv,XGBoost,F1 (%),92.8,95,-2.2
+D1,D4.csv,LightGBM,F1 (%),90.55,95,-4.45
+D1,D4.csv,LogitBoost,F1 (%),88.8,92,-3.2
+D1,D4.csv,Classical Stacking,F1 (%),92.06,94,-1.94
+D1,D4.csv,Two-Level Stacking,F1 (%),92.43,95,-2.57
+D1,D4.csv,Multi-Level Stacking,F1 (%),92.43,95,-2.57
+D2,D3.csv,Classical Bagging,F1 (%),86.11,87,-0.89
+D2,D3.csv,Decision Tree,F1 (%),81.69,87,-5.31
+D2,D3.csv,Dagging,F1 (%),76.47,87,-10.53
+D2,D3.csv,Random Forest,F1 (%),87.67,87,0.67
+D2,D3.csv,Extra Trees,F1 (%),86.49,87,-0.51
+D2,D3.csv,Random Subspace,F1 (%),83.78,87,-3.22
+D2,D3.csv,Classical Boosting,F1 (%),84.51,82,2.51
+D2,D3.csv,AdaBoost,F1 (%),84.51,86,-1.49
+D2,D3.csv,CatBoost,F1 (%),85.33,89,-3.67
+D2,D3.csv,XGBoost,F1 (%),81.69,90,-8.31
+D2,D3.csv,LightGBM,F1 (%),83.33,85,-1.67
+D2,D3.csv,LogitBoost,F1 (%),85.71,85,0.71
+D2,D3.csv,Classical Stacking,F1 (%),88.0,89,-1.0
+D2,D3.csv,Two-Level Stacking,F1 (%),88.0,89,-1.0
+D2,D3.csv,Multi-Level Stacking,F1 (%),84.93,84,0.93
+D3,D2.csv,Classical Bagging,F1 (%),100.0,98,2.0
+D3,D2.csv,Decision Tree,F1 (%),98.55,98,0.55
+D3,D2.csv,Dagging,F1 (%),93.33,98,-4.67
+D3,D2.csv,Random Forest,F1 (%),100.0,98,2.0
+D3,D2.csv,Extra Trees,F1 (%),100.0,98,2.0
+D3,D2.csv,Random Subspace,F1 (%),100.0,99,1.0
+D3,D2.csv,Classical Boosting,F1 (%),97.63,74,23.63
+D3,D2.csv,AdaBoost,F1 (%),89.4,91,-1.6
+D3,D2.csv,CatBoost,F1 (%),100.0,99,1.0
+D3,D2.csv,XGBoost,F1 (%),100.0,99,1.0
+D3,D2.csv,LightGBM,F1 (%),100.0,99,1.0
+D3,D2.csv,LogitBoost,F1 (%),89.2,99,-9.8
+D3,D2.csv,Classical Stacking,F1 (%),100.0,99,1.0
+D3,D2.csv,Two-Level Stacking,F1 (%),100.0,100,0.0
+D3,D2.csv,Multi-Level Stacking,F1 (%),100.0,99,1.0
+D4,D1.csv,Classical Bagging,F1 (%),70.27,56,14.27
+D4,D1.csv,Decision Tree,F1 (%),51.61,56,-4.39
+D4,D1.csv,Dagging,F1 (%),62.5,51,11.5
+D4,D1.csv,Random Forest,F1 (%),70.59,51,19.59
+D4,D1.csv,Extra Trees,F1 (%),46.67,51,-4.33
+D4,D1.csv,Random Subspace,F1 (%),62.5,62,0.5
+D4,D1.csv,Classical Boosting,F1 (%),66.67,75,-8.33
+D4,D1.csv,AdaBoost,F1 (%),64.52,73,-8.48
+D4,D1.csv,CatBoost,F1 (%),62.07,71,-8.93
+D4,D1.csv,XGBoost,F1 (%),64.52,73,-8.48
+D4,D1.csv,LightGBM,F1 (%),68.75,76,-7.25
+D4,D1.csv,LogitBoost,F1 (%),66.67,70,-3.33
+D4,D1.csv,Classical Stacking,F1 (%),70.59,99,-28.41
+D4,D1.csv,Two-Level Stacking,F1 (%),70.59,94,-23.41
+D4,D1.csv,Multi-Level Stacking,F1 (%),70.59,73,-2.41
+D1,D4.csv,Classical Bagging,ROC-AUC (%),96.71,91,5.71
+D1,D4.csv,Decision Tree,ROC-AUC (%),88.0,91,-3.0
+D1,D4.csv,Dagging,ROC-AUC (%),91.03,92,-0.97
+D1,D4.csv,Random Forest,ROC-AUC (%),97.07,92,5.07
+D1,D4.csv,Extra Trees,ROC-AUC (%),97.82,92,5.82
+D1,D4.csv,Random Subspace,ROC-AUC (%),96.96,92,4.96
+D1,D4.csv,Classical Boosting,ROC-AUC (%),94.96,76,18.96
+D1,D4.csv,AdaBoost,ROC-AUC (%),92.78,87,5.78
+D1,D4.csv,CatBoost,ROC-AUC (%),96.69,94,2.69
+D1,D4.csv,XGBoost,ROC-AUC (%),96.49,94,2.49
+D1,D4.csv,LightGBM,ROC-AUC (%),96.12,95,1.12
+D1,D4.csv,LogitBoost,ROC-AUC (%),93.81,91,2.81
+D1,D4.csv,Classical Stacking,ROC-AUC (%),96.54,85,11.54
+D1,D4.csv,Two-Level Stacking,ROC-AUC (%),96.43,95,1.43
+D1,D4.csv,Multi-Level Stacking,ROC-AUC (%),96.44,95,1.44
+D2,D3.csv,Classical Bagging,ROC-AUC (%),88.1,88,0.1
+D2,D3.csv,Decision Tree,ROC-AUC (%),80.09,85,-4.91
+D2,D3.csv,Dagging,ROC-AUC (%),83.39,88,-4.61
+D2,D3.csv,Random Forest,ROC-AUC (%),92.53,88,4.53
+D2,D3.csv,Extra Trees,ROC-AUC (%),90.8,88,2.8
+D2,D3.csv,Random Subspace,ROC-AUC (%),91.02,88,3.02
+D2,D3.csv,Classical Boosting,ROC-AUC (%),87.88,84,3.88
+D2,D3.csv,AdaBoost,ROC-AUC (%),88.74,85,3.74
+D2,D3.csv,CatBoost,ROC-AUC (%),90.15,85,5.15
+D2,D3.csv,XGBoost,ROC-AUC (%),85.61,84,1.61
+D2,D3.csv,LightGBM,ROC-AUC (%),87.34,85,2.34
+D2,D3.csv,LogitBoost,ROC-AUC (%),89.39,85,4.39
+D2,D3.csv,Classical Stacking,ROC-AUC (%),88.64,88,0.64
+D2,D3.csv,Two-Level Stacking,ROC-AUC (%),88.64,83,5.64
+D2,D3.csv,Multi-Level Stacking,ROC-AUC (%),89.07,88,1.07
+D3,D2.csv,Classical Bagging,ROC-AUC (%),100.0,98,2.0
+D3,D2.csv,Decision Tree,ROC-AUC (%),98.57,97,1.57
+D3,D2.csv,Dagging,ROC-AUC (%),97.85,99,-1.15
+D3,D2.csv,Random Forest,ROC-AUC (%),100.0,99,1.0
+D3,D2.csv,Extra Trees,ROC-AUC (%),100.0,99,1.0
+D3,D2.csv,Random Subspace,ROC-AUC (%),100.0,99,1.0
+D3,D2.csv,Classical Boosting,ROC-AUC (%),98.76,78,20.76
+D3,D2.csv,AdaBoost,ROC-AUC (%),95.74,91,4.74
+D3,D2.csv,CatBoost,ROC-AUC (%),100.0,98,2.0
+D3,D2.csv,XGBoost,ROC-AUC (%),100.0,98,2.0
+D3,D2.csv,LightGBM,ROC-AUC (%),100.0,98,2.0
+D3,D2.csv,LogitBoost,ROC-AUC (%),95.12,94,1.12
+D3,D2.csv,Classical Stacking,ROC-AUC (%),100.0,82,18.0
+D3,D2.csv,Two-Level Stacking,ROC-AUC (%),100.0,98,2.0
+D3,D2.csv,Multi-Level Stacking,ROC-AUC (%),100.0,100,0.0
+D4,D1.csv,Classical Bagging,ROC-AUC (%),87.23,77,10.23
+D4,D1.csv,Decision Tree,ROC-AUC (%),66.24,68,-1.76
+D4,D1.csv,Dagging,ROC-AUC (%),87.1,65,22.1
+D4,D1.csv,Random Forest,ROC-AUC (%),89.09,65,24.09
+D4,D1.csv,Extra Trees,ROC-AUC (%),83.57,65,18.57
+D4,D1.csv,Random Subspace,ROC-AUC (%),83.38,70,13.38
+D4,D1.csv,Classical Boosting,ROC-AUC (%),86.78,68,18.78
+D4,D1.csv,AdaBoost,ROC-AUC (%),87.8,70,17.8
+D4,D1.csv,CatBoost,ROC-AUC (%),88.19,69,19.19
+D4,D1.csv,XGBoost,ROC-AUC (%),83.7,71,12.7
+D4,D1.csv,LightGBM,ROC-AUC (%),83.57,79,4.57
+D4,D1.csv,LogitBoost,ROC-AUC (%),86.91,67,19.91
+D4,D1.csv,Classical Stacking,ROC-AUC (%),88.32,88,0.32
+D4,D1.csv,Two-Level Stacking,ROC-AUC (%),88.45,84,4.45
+D4,D1.csv,Multi-Level Stacking,ROC-AUC (%),88.32,81,7.32
+D1,D4.csv,Classical Bagging,AUPRC (%),95.5,89,6.5
+D1,D4.csv,Decision Tree,AUPRC (%),85.65,89,-3.35
+D1,D4.csv,Dagging,AUPRC (%),88.91,90,-1.09
+D1,D4.csv,Random Forest,AUPRC (%),95.29,90,5.29
+D1,D4.csv,Extra Trees,AUPRC (%),97.77,90,7.77
+D1,D4.csv,Random Subspace,AUPRC (%),96.13,89,7.13
+D1,D4.csv,Classical Boosting,AUPRC (%),95.1,73,22.1
+D1,D4.csv,AdaBoost,AUPRC (%),92.35,84,8.35
+D1,D4.csv,CatBoost,AUPRC (%),96.34,91,5.34
+D1,D4.csv,XGBoost,AUPRC (%),95.91,93,2.91
+D1,D4.csv,LightGBM,AUPRC (%),95.73,93,2.73
+D1,D4.csv,LogitBoost,AUPRC (%),93.74,88,5.74
+D1,D4.csv,Classical Stacking,AUPRC (%),95.7,82,13.7
+D1,D4.csv,Two-Level Stacking,AUPRC (%),95.45,93,2.45
+D1,D4.csv,Multi-Level Stacking,AUPRC (%),95.47,93,2.47
+D2,D3.csv,Classical Bagging,AUPRC (%),88.09,84,4.09
+D2,D3.csv,Decision Tree,AUPRC (%),75.3,82,-6.7
+D2,D3.csv,Dagging,AUPRC (%),82.83,85,-2.17
+D2,D3.csv,Random Forest,AUPRC (%),93.8,85,8.8
+D2,D3.csv,Extra Trees,AUPRC (%),91.21,85,6.21
+D2,D3.csv,Random Subspace,AUPRC (%),92.26,85,7.26
+D2,D3.csv,Classical Boosting,AUPRC (%),88.1,81,7.1
+D2,D3.csv,AdaBoost,AUPRC (%),88.07,82,6.07
+D2,D3.csv,CatBoost,AUPRC (%),91.74,82,9.74
+D2,D3.csv,XGBoost,AUPRC (%),85.35,80,5.35
+D2,D3.csv,LightGBM,AUPRC (%),88.39,82,6.39
+D2,D3.csv,LogitBoost,AUPRC (%),89.97,83,6.97
+D2,D3.csv,Classical Stacking,AUPRC (%),89.59,85,4.59
+D2,D3.csv,Two-Level Stacking,AUPRC (%),89.6,82,7.6
+D2,D3.csv,Multi-Level Stacking,AUPRC (%),90.34,82,8.34
+D3,D2.csv,Classical Bagging,AUPRC (%),100.0,98,2.0
+D3,D2.csv,Decision Tree,AUPRC (%),98.61,97,1.61
+D3,D2.csv,Dagging,AUPRC (%),97.11,98,-0.89
+D3,D2.csv,Random Forest,AUPRC (%),100.0,98,2.0
+D3,D2.csv,Extra Trees,AUPRC (%),100.0,98,2.0
+D3,D2.csv,Random Subspace,AUPRC (%),100.0,98,2.0
+D3,D2.csv,Classical Boosting,AUPRC (%),98.54,76,22.54
+D3,D2.csv,AdaBoost,AUPRC (%),96.1,89,7.1
+D3,D2.csv,CatBoost,AUPRC (%),100.0,98,2.0
+D3,D2.csv,XGBoost,AUPRC (%),100.0,98,2.0
+D3,D2.csv,LightGBM,AUPRC (%),100.0,98,2.0
+D3,D2.csv,LogitBoost,AUPRC (%),92.9,91,1.9
+D3,D2.csv,Classical Stacking,AUPRC (%),100.0,79,21.0
+D3,D2.csv,Two-Level Stacking,AUPRC (%),100.0,99,1.0
+D3,D2.csv,Multi-Level Stacking,AUPRC (%),100.0,98,2.0
+D4,D1.csv,Classical Bagging,AUPRC (%),78.52,66,12.52
+D4,D1.csv,Decision Tree,AUPRC (%),50.64,58,-7.36
+D4,D1.csv,Dagging,AUPRC (%),74.08,54,20.08
+D4,D1.csv,Random Forest,AUPRC (%),82.35,54,28.35
+D4,D1.csv,Extra Trees,AUPRC (%),71.41,54,17.41
+D4,D1.csv,Random Subspace,AUPRC (%),71.67,65,6.67
+D4,D1.csv,Classical Boosting,AUPRC (%),71.13,62,9.13
+D4,D1.csv,AdaBoost,AUPRC (%),78.53,64,14.53
+D4,D1.csv,CatBoost,AUPRC (%),77.94,60,17.94
+D4,D1.csv,XGBoost,AUPRC (%),75.02,59,16.02
+D4,D1.csv,LightGBM,AUPRC (%),76.29,64,12.29
+D4,D1.csv,LogitBoost,AUPRC (%),78.41,55,23.41
+D4,D1.csv,Classical Stacking,AUPRC (%),81.87,61,20.87
+D4,D1.csv,Two-Level Stacking,AUPRC (%),81.86,64,17.86
+D4,D1.csv,Multi-Level Stacking,AUPRC (%),81.69,76,5.69

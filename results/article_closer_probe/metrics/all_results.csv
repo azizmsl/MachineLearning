@@ -1,0 +1,2 @@
+model,family,seed,scoring,cv_folds,best_cv_score,best_params,fit_time_s,pred_time_s,accuracy,precision,recall,f1,auc,auprc,f1_weighted,recall_weighted,dataset,n_train,n_test,n_classes,n_duplicates_removed
+Decision Tree,Bagging,42,accuracy,5,0.696081473329891,"{""criterion"": ""gini"", ""max_depth"": 5, ""min_samples_leaf"": 5}",10.801,0.1445,0.6714927608587119,0.15635993178249197,0.22470631531034213,0.17918426929360698,0.8566668282381189,0.2969911365897277,0.6097442857474984,0.6714927608587119,D15,8012,2003,7,0

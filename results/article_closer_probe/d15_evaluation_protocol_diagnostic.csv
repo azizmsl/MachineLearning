@@ -1,0 +1,4 @@
+protocol,n_train,n_evaluated,accuracy,precision_macro,recall_macro,f1_macro,auc_macro_ovr,auprc_macro,features,encoding,selection
+training rows scored on themselves (resubstitution),10015,10015,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,"all six predictors, including lesion_id and image_id",ordinal categories; median imputation for age,"untuned, unrestricted DecisionTree; diagnostic only"
+stratified random-row 80/20 holdout,8012,2003,0.632551,0.356148,0.457812,0.384608,0.694097,0.244826,"all six predictors, including lesion_id and image_id",ordinal categories; median imputation for age,"untuned, unrestricted DecisionTree; diagnostic only"
+stratified lesion-group 80/20 holdout,8011,2004,0.513473,0.235597,0.261483,0.232171,0.582508,0.177207,"all six predictors, including lesion_id and image_id",ordinal categories; median imputation for age,"untuned, unrestricted DecisionTree; diagnostic only"

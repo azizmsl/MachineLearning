@@ -1,0 +1,8 @@
+,n_unique,dtype
+mcv,26,int64
+alkphos,78,int64
+sgpt,67,int64
+sgot,47,int64
+gammagt,94,int64
+drinks,16,float64
+selector,2,int64

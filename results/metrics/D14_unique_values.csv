@@ -1,0 +1,9 @@
+,n_unique,dtype
+Unnamed: 0,90,int64
+gravity,41,float64
+ph,80,float64
+osmo,85,int64
+cond,76,float64
+urea,82,int64
+calc,86,float64
+target,2,int64
